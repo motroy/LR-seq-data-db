@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T05:27:18Z",
+  "generated_at": "2026-12-06T05:59:05Z",
   "repository": "https://github.com/motroy/LR-seq-data-db",
-  "commit": "747bf1e91bdfaa362d4bc1dd791198455af23465",
-  "workflow_run": "https://github.com/motroy/LR-seq-data-db/actions/runs/46227964935",
+  "commit": "bb6753b2cd1102d47dbf8b96653c611fec6ce108",
+  "workflow_run": "https://github.com/motroy/LR-seq-data-db/actions/runs/47613162486",
   "upstream": {
     "name": "European Nucleotide Archive (ENA) Portal API",
     "endpoint": "https://www.ebi.ac.uk/ena/portal/api/search",
@@ -17,9 +17,9 @@
         "instrument_platform=\"OXFORD_NANOPORE\" AND tax_tree(2)",
         "instrument_platform=\"PACBIO_SMRT\" AND tax_tree(2)"
       ],
-      "records": 134142,
-      "bytes": 3228110,
-      "sha256": "4125e4549b45c828e3b7f3d89dc4ff89fd8e45bd2120f23e5b4bbb1112d36518"
+      "records": 134995,
+      "bytes": 3263822,
+      "sha256": "4f9ff90de4a1eae55101cbf0170093fa2c7f6356f622f7b5a45a1fcecb912f51"
     },
     "data_metagenome.json.gz": {
       "description": "Long-read metagenomic runs (MGx dashboard)",
@@ -28,9 +28,9 @@
         "instrument_platform=\"OXFORD_NANOPORE\" AND tax_tree(408169)",
         "instrument_platform=\"PACBIO_SMRT\" AND tax_tree(408169)"
       ],
-      "records": 261465,
-      "bytes": 4786802,
-      "sha256": "af981c7103f9513c3766bb6e4f550bd23afc21f50131440140ec4ec34ea4e60e"
+      "records": 262398,
+      "bytes": 4822706,
+      "sha256": "69f2af9d36632876b5e81e2f853dc7a97eb5af26c6bf4b331ac6afc48e68a2eb"
     },
     "hybrid_wgs.json.gz": {
       "description": "Biosamples with both long- and short-read runs (WGS)",
@@ -44,9 +44,9 @@
         "instrument_platform=\"LS454\" AND tax_tree(2)",
         "instrument_platform=\"COMPLETE_GENOMICS\" AND tax_tree(2)"
       ],
-      "records": 42390,
-      "bytes": 824405,
-      "sha256": "85a3e9f32ca63c5c44c25abb4c196ab35bb81fa52531022e62c74fa7e31cabcb"
+      "records": 42419,
+      "bytes": 825533,
+      "sha256": "5662a65b58051f508f2bcdc9cc96b97f85633b7e70b9c5b03a0017d623f5def3"
     },
     "hybrid_mgx.json.gz": {
       "description": "Biosamples with both long- and short-read runs (MGx)",
@@ -60,16 +60,16 @@
         "instrument_platform=\"LS454\" AND tax_tree(408169)",
         "instrument_platform=\"COMPLETE_GENOMICS\" AND tax_tree(408169)"
       ],
-      "records": 10845,
-      "bytes": 177974,
-      "sha256": "741a4a904738e31f97469f3dddc35b401891be185de878a61071f369af9220e6"
+      "records": 11018,
+      "bytes": 179901,
+      "sha256": "55611b8b6952714e396aaeddc4f6e95d06525bc9aaa06aa91bd7b00df1a4c99e"
     },
     "sample_counts.csv": {
       "description": "Weekly totals appended by generate_plot.py",
       "script": "genome-dashboard/generate_plot.py",
       "records": null,
-      "bytes": 2672,
-      "sha256": "9c9085c36f4b6a4ba3e2e4211c557f310d50ef201a63757ea8556f074cb6e980"
+      "bytes": 2723,
+      "sha256": "65efe92a78dd7ebecbed04647b5ae553ab06919fb8865f5f811078346970d223"
     }
   }
 }
