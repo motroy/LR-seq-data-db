@@ -1105,3 +1105,33 @@
 2026-12-06 05:58:57,271 - INFO - Hybrid biosamples (long ∩ short): 11,018
 2026-12-06 05:58:57,724 - INFO - Results saved to genome-dashboard/hybrid_mgx.json.gz
 2026-12-06 05:58:57,724 - INFO - Done in 1137.0s — 11,018 hybrid biosamples written.
+2026-12-13 11:24:00,736 - INFO - Loading long-read data from local file: genome-dashboard/data_bacteria.json.gz
+2026-12-13 11:24:01,054 - INFO -   Loaded 135,326 long-read runs (0 skipped — no biosample ID)
+2026-12-13 11:24:01,179 - INFO - Long-read: 135,326 runs across 113,335 unique biosamples
+2026-12-13 11:24:01,179 - INFO - Fetching short-read runs for tax_id=2...
+2026-12-13 12:02:51,152 - INFO -   ILLUMINA: 3,689,500 runs fetched
+2026-12-13 12:03:02,369 - INFO -   ION_TORRENT: 17,241 runs fetched
+2026-12-13 12:04:39,872 - WARNING -   BGISEQ attempt 1 failed: Response ended prematurely. Retrying in 5s...
+2026-12-13 12:06:20,308 - WARNING -   BGISEQ attempt 2 failed: Response ended prematurely. Retrying in 10s...
+2026-12-13 12:07:22,298 - INFO -   BGISEQ: 10,222 runs fetched
+2026-12-13 12:09:57,500 - WARNING -   LS454 attempt 1 failed: Response ended prematurely. Retrying in 5s...
+2026-12-13 12:10:11,537 - INFO -   LS454: 21,964 runs fetched
+2026-12-13 12:10:12,599 - INFO -   COMPLETE_GENOMICS: 1,242 runs fetched
+2026-12-13 12:10:17,602 - INFO - Short-read: 3,740,169 runs across 3,552,107 unique biosamples
+2026-12-13 12:10:18,011 - INFO - Hybrid biosamples (long ∩ short): 39,158
+2026-12-13 12:10:19,026 - INFO - Results saved to genome-dashboard/hybrid_wgs.json.gz
+2026-12-13 12:10:19,026 - INFO - Done in 2778.3s — 39,158 hybrid biosamples written.
+2026-12-13 12:10:19,958 - INFO - Loading long-read data from local file: genome-dashboard/data_metagenome.json.gz
+2026-12-13 12:10:20,494 - INFO -   Loaded 263,327 long-read runs (0 skipped — no biosample ID)
+2026-12-13 12:10:20,718 - INFO - Long-read: 263,327 runs across 226,765 unique biosamples
+2026-12-13 12:10:20,719 - INFO - Fetching short-read runs for tax_id=408169...
+2026-12-13 12:14:07,710 - INFO -   ILLUMINA: 9,524,005 runs fetched
+2026-12-13 12:14:35,953 - INFO -   ION_TORRENT: 207,917 runs fetched
+2026-12-13 12:15:35,190 - INFO -   BGISEQ: 40,919 runs fetched
+2026-12-13 12:20:34,144 - WARNING -   LS454 attempt 1 failed: Response ended prematurely. Retrying in 5s...
+2026-12-13 12:22:23,247 - INFO -   LS454: 305,586 runs fetched
+2026-12-13 12:23:25,502 - INFO -   COMPLETE_GENOMICS: 912 runs fetched
+2026-12-13 12:23:40,443 - INFO - Short-read: 10,079,339 runs across 8,651,860 unique biosamples
+2026-12-13 12:23:41,367 - INFO - Hybrid biosamples (long ∩ short): 11,023
+2026-12-13 12:23:41,704 - INFO - Results saved to genome-dashboard/hybrid_mgx.json.gz
+2026-12-13 12:23:41,704 - INFO - Done in 801.7s — 11,023 hybrid biosamples written.
